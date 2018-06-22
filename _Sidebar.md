@@ -1,0 +1,1 @@
+It is strongly recommended that you complete these tutorials in order to ensure proper IoT Hub setup and matching code.
