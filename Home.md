@@ -2,6 +2,8 @@
 
 These tutorials will take you through a simple, straight-forward setup of your IoT Hub server and device so that you can get coding right away. No unnecessary sensors, simulated data, or tons of extra methods - this is the bare-bones minimum requirement to get connected and busy.
 
+View the tutorials by clicking the links below, or download the DOCX files to print.
+
 * [Tutorial 0](https://github.com/geek96boolean10/lets-iot-hub/wiki/Tutorial-0): Setting up your Raspberry Pi 3 for first time use
 * [Tutorial 1](https://github.com/geek96boolean10/lets-iot-hub/wiki/Tutorial-1): Setting up an IoT Hub, getting connected, and sending a server-to-client message
 * Tutorial 2: Sending data from your Raspberry Pi 3 to the IoT Hub server
