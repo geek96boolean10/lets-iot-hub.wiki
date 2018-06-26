@@ -26,7 +26,7 @@ To compile the Python library, run the following (adjusting the directory path a
 `sudo ./setup.sh`
 
 > **Tips:**
-> * You can change directories using *wildcards if you have no other similarly-named directories. In the above example: “cd ./iot-*” will get you to the correct directory.
+> * You can change directories using \*wildcards if you have no other similarly-named directories. In the above example: “cd ./iot-*” will get you to the correct directory.
 > * The base directory “./” here refers to “/home/pi”. You’ll find the new folder and files here if you used git clone. Otherwise, replace it with your downloaded and extracted zip folder location.
 > * As the Github documentation states, you may find that iothub_client.so gets stuck while compiling. To prevent this from happening, open a second terminal and prepare to run “free -m” whenever you see the compiling slow down. It is possible that having an active VNC connection causes this problem; try viewing your Pi via HDMI or control it via SSH if the freezes persist. If the system does freeze completely, it is safe to forcefully reboot the Pi by disconnecting and reconnecting the power source.
 
