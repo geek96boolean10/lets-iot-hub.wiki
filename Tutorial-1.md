@@ -49,7 +49,7 @@ Once you’ve launched Python, you’ll need to create a new document via File>N
 	from iothub_client import IoTHubClient, IoTHubClientError, IoTHubTransportProvider, IoTHubClientResult, IoTHubMessage, IoTHubMessageDispositionResult, IoTHubError, DeviceMethodReturnValue
 	import sys
 	import time
-	import Pi.GPIO as GPIO`
+	import Pi.GPIO as GPIO
 
 >**Tip:** Don’t simply copy-and-paste the code snippets here. Due to special formatting, they might not behave as you’d expect in the IDE.
 
