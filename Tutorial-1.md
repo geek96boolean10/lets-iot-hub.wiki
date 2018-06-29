@@ -25,6 +25,8 @@ To compile the Python library, run the following (adjusting the directory path a
 
 `sudo ./setup.sh`
 
+![Screenshot of Terminal](https://orig00.deviantart.net/2427/f/2018/180/e/7/02_sudosetup_by_geek96boolean10-dcft6on.png)
+
 > **Tips:**
 > * You can change directories using \*wildcards if you have no other similarly-named directories. In the above example: “cd ./iot-*” will get you to the correct directory.
 > * The base directory “./” here refers to “/home/pi”. You’ll find the new folder and files here if you used git clone. Otherwise, replace it with your downloaded and extracted zip folder location.
@@ -40,9 +42,13 @@ Make sure you keep your IoT Hub Device Details page open, either on a separate d
 ## The Library
 After compiling, you’ll find a file “iothub_client.so” approximately 3.6 MB in size, described as a shared library. This is the Python-ready library compiled from the original C code. You’ll also find, nestled in the directories “device/iothub_python”, the Python wrapper source code. It serves as a decent reference for all the methods and parameters you will need to write a IoTHub device.
 
+![Screenshot of Files](https://orig00.deviantart.net/8c38/f/2018/180/3/a/03_libraryfile_by_geek96boolean10-dcft6oi.png)
+
 This iothub_client.so library (henceforth referred to as ‘the library’) contains the networking protocol and various classes that will shortcut us into immediately writing useful applications. Although there are a lot of functions and callback methods at your disposal, for this starter tutorial we’ll only be using a few of them. Of course, I strongly encourage you to explore the many facets of the library and to introduce new code wherever you fancy – but I won’t be, for now.
 ## Setting Up the Code 
 > **Important note**: Python 3 uses a different set of method calls than Python 2 for initializing stuff. This library and tutorial will not work with Python 3. Ensure you’re using Python 2. In Raspbian Jessie, both options will be available under the Programming menu item – ensure that you select “Python 2 (IDLE)”.
+
+![Selecting Python 2](https://orig00.deviantart.net/e351/f/2018/180/4/9/01_python2_by_geek96boolean10-dcft6ow.png)
 
 Once you’ve launched Python, you’ll need to create a new document via File>New File. Let’s set up the file with the important import statements:
 
@@ -71,6 +77,8 @@ Alternatively, if you’d prefer, you can create three variables to store each p
 Now that we have our document set up, we can start creating the client that will communicate with our Hub. I recommend saving and Running the module periodically to ensure your code works. Go ahead and give it a try.
 
 If you’ve followed the steps above, you may notice that Python doesn’t recognize your imports! This is because you haven’t created a copy of the library in the same directory as your Python file. Find where “iothub_client.so” resides, and make a copy of it into the directory where you saved your code. Recall that this should be in the repository directory, and will not exist until the “setup.sh” script has been run.
+
+![Screenshot of Imports](https://orig00.deviantart.net/26ad/f/2018/180/b/d/04_imports_by_geek96boolean10-dcft6oc.png)
 
 Some files and folders may be hidden, and you may need to run an elevated File Manager to see them. If that’s the case, execute `sudo pcmanfm` in a terminal.
 
@@ -151,6 +159,8 @@ Run the code again. You’ll notice that the shell no longer immediately informs
 ## Sending a Message
 If you have your **_Device Details_** page open, read on. If not, you can find it via Home>Your Hub>IoT Devices>Your Device. Remember, this is the page with your **_device’s Connection String_** on it, not the Hub’s connection string.
 
+![Device Details page](https://orig00.deviantart.net/d34e/f/2018/180/d/9/04_jdevicedetails_by_geek96boolean10-dcft6o1.png)
+
 On the upper menu of Device Details, you’ll see a button labelled “Message To Device”. Opening that will bring you to a simple form that supports sending a message and some additional information. Type something into the Message Body portion of the form, and click Send Message at the top. 
 > **Note:** You cannot transmit “unidentified ASCII symbols” through the messaging portal.
 
@@ -159,6 +169,8 @@ If everything is set up properly, your Python shell should indicate that the ser
 Now that we’ve established that you can make a connection and transfer information from server to client, let’s make this a more visual experience. Prepare a standard LED and a resistor of about 100 ohms, and locate a free pin on your Pi3. For this tutorial, we’ll be using GPIO pin 6 as labelled by the Pi3 pinout, but you may choose any number that supports GPIO.
 
 Connect the LED’s positive terminal (the longer leg) to pin 6, and connect the negative terminal to the resistor. Finally, connect the resistor to ground (GND). This should be a circuit in series, not parallel. 
+
+![Circuit Diagram](https://orig00.deviantart.net/33cc/f/2018/180/d/9/05_circuit_by_geek96boolean10-dcft6nv.png)
 
 The Pi3 GPIO pinouts all deliver 3V – if you see that the LED is extremely bright, remove it immediately and replace your resistor with a higher value resistor. If your LED is dim, reduce your resistor value. If your LED suddenly turns off, disconnect and test it with a 1.5 V source (AA battery or similar) – it may have burned out. 
 > **Note:** If you’re unfamiliar with resistors or circuitry, follow all of the given values and pin selection exactly. This will help reduce the chance of malfunction. 
