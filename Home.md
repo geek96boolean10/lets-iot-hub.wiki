@@ -7,7 +7,7 @@ View the tutorials by clicking the links below, or download the DOCX files to pr
 * [Tutorial 0](https://github.com/geek96boolean10/lets-iot-hub/wiki/Tutorial-0): Setting up your Raspberry Pi 3 for first time use
 * [Tutorial 1](https://github.com/geek96boolean10/lets-iot-hub/wiki/Tutorial-1): Setting up an IoT Hub, getting connected, and sending a server-to-client message
 * [Tutorial 2](https://github.com/geek96boolean10/lets-iot-hub/wiki/Tutorial-2): Sending data from your Raspberry Pi 3 to the IoT Hub server
-* Tutorial 3: Creating a message viewer, and saving server data to file
+* [Tutorial 3](https://www.codeproject.com/Articles/1251536/Lets-IoT-Hub-Tutorial-3): Creating a message viewer, and saving server data to file
 
 These tutorials assume some background knowledge of programming, but no prior experience with Raspbian (or any Linux distribution), GPIO microprocessors (Pi, Arduino, etc), or Python.
 
